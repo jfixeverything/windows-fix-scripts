@@ -119,6 +119,10 @@ Each folder has the fix file, its undo file, and a link to its guide with screen
 | [Fix Thumbnails Not Showing in File Explorer: Pictures Show Only Icons (Windows 10/11, 2 Ways)](fix/thumbnails-not-showing/) | `show-thumbnails.bat` + undo | [guide](https://jfixeverything.com/fix/thumbnails-not-showing/) |
 | [Fix "The System Administrator Has Set Policies to Prevent This Installation" (Windows 10/11, 2 Ways)](fix/msi-blocked-by-policy/) | `allow-msi-installs.bat` + undo | [guide](https://jfixeverything.com/fix/msi-blocked-by-policy/) |
 | [USB Flash Drive Not Showing Up on One PC? USB Storage Is Disabled (USBSTOR) (Windows 10/11, 2 Ways)](fix/usb-drives-blocked/) | `enable-usb-storage.bat` + undo | [guide](https://jfixeverything.com/fix/usb-drives-blocked/) |
+| [Windows + L Not Working: Cannot Lock the PC, Lock Missing From Ctrl+Alt+Del (Windows 10/11, 2 Ways)](fix/win-l-lock-not-working/) | `enable-lock.bat` + undo | [guide](https://jfixeverything.com/fix/win-l-lock-not-working/) |
+| [Fix "This Operation Has Been Cancelled Due to Restrictions in Effect on This Computer" When Opening a Program (Windows 10/11, 2 Ways)](fix/operation-cancelled-restrictions/) | `remove-program-block.bat` + undo | [guide](https://jfixeverything.com/fix/operation-cancelled-restrictions/) |
+| [Right-Click Not Working on Desktop and in File Explorer: No Context Menu (Windows 10/11, 2 Ways)](fix/right-click-not-working/) | `enable-right-click.bat` + undo | [guide](https://jfixeverything.com/fix/right-click-not-working/) |
+| [Folder Options Missing or Greyed Out in File Explorer: Cannot Show Hidden Files (Windows 10/11, 2 Ways)](fix/folder-options-missing/) | `enable-folder-options.bat` + undo | [guide](https://jfixeverything.com/fix/folder-options-missing/) |
 
 ## How to
 
